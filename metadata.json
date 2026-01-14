@@ -1,0 +1,8 @@
+{
+  "name": "MaintAI - Virtual Maintenance Engineer",
+  "description": "An AI-powered industrial maintenance platform for logging faults, getting real-time AI diagnosis, and managing factory-wide alarm systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

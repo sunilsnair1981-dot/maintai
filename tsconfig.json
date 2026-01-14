@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "lib": ["ES2022"],
+    "types": ["node"]
+  },
+  "include": ["server.ts", "types.ts", "constants.ts", "services/apiService.ts", "services/geminiService.ts"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.tsx",
+    "index.tsx",
+    "App.tsx",
+    "components/**",
+    "**/*.test.ts"
+  ]
+}

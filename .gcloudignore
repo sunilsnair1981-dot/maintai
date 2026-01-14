@@ -1,0 +1,12 @@
+.gcloudignore
+.git
+.gitignore
+node_modules/
+dist/
+*.log
+.DS_Store
+# Frontend source files (optional to exclude if only deploying backend)
+# index.tsx
+# App.tsx
+# components/
+# index.html

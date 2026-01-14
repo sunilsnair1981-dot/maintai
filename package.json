@@ -1,0 +1,25 @@
+{
+  "name": "maintai-backend",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node server.ts",
+    "gcp-build": "npm run build"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.18.0",
+    "@google-cloud/firestore": "^8.1.0",
+    "@google/genai": "^1.35.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "typescript": "^5.7.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0"
+  }
+}
